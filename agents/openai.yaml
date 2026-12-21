@@ -1,0 +1,4 @@
+interface:
+  display_name: "周小鸟开窍"
+  short_description: "聊清一门生意、一个选择和背后真正影响结果的条件"
+  default_prompt: "使用 $zxnskill 打开周小鸟开窍工作台。"
